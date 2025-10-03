@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant's</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <h2>Restaurant’s</h2>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#menue">Menu</a></li>
+      <li><a href="category.html">Categories</a></li>
+      <li><a href="#">Cards</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </div>
+
+  <!-- Slider -->
+  <div class="slider">
+    <div class="arrow left">&#10094;</div>
+    <div class="slider-content">
+      <h1>Enjoy Our<br>Delicious Meal</h1>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Veritatis beatae suscipit recusandae illum porro quia maxime velit,
+        placeat totam, perferendis aliquam error repudiandae eius quas id
+        cumque commodi unde ipsum?
+      </p>
+    </div>
+    <div class="arrow right">&#10095;</div>
+  </div>
+
+  <!-- About Us -->
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta debitis eligendi
+      aliquam quibusdam? Ex suscipit sed magnam odio! Mollitia, iure! Sequi quo rem
+      tempora alias delectus itaque eos fugit dolor!
+    </p>
+  </section>
+
+  <!-- Menu -->
+  <section class="menu-section" id="menue">
+    <h2>Our Menu</h2>
+    <div class="menu-filters">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="steak">Steak</button>
+      <button class="filter-btn" data-category="pasta">Pasta</button>
+      <button class="filter-btn" data-category="pizza">Pizza</button>
+      <button class="filter-btn" data-category="drinks">Drinks</button>
+    </div>
+    <div class="menu-items">
+
+      <!-- Pizza -->
+      <div class="card" data-category="pizza">
+        <img src="./imgs/img3.jpeg" alt="pizza">
+        <div class="card-body">
+          <h3>Pizza Pepperoni 15$</h3>
+          <button>Add to Card</button>
+        </div>
+      </div>
+      <div class="card" data-category="pizza">
+        <img src="./imgs/img4.jpeg" alt="pizza">
+        <div class="card-body">
+          <h3>Vegetarian Pizza 12$</h3>
+          <button>Add to Card</button>
+        </div>
+      </div>
+
+      <!-- Steak -->
+      <div class="card" data-category="steak">
+        <img src="./imgs/img1.jpeg" alt="steak">
+        <div class="card-body">
+          <h3>Grilled Steak 25$</h3>
+          <button>Add to Card</button>
+        </div>
+      </div>
+      <div class="card" data-category="steak">
+        <img src="./imgs/img2.jpeg" alt="steak">
+        <div class="card-body">
+          <h3>Steak with Fries 30$</h3>
+          <button>Add to Card</button>
+        </div>
+      </div>
+
+      <!-- Pasta -->
+      <div class="card" data-category="pasta">
+        <img src="./imgs/img5.jpeg" alt="pasta">
+        <div class="card-body">
+          <h3>Spaghetti Bolognese 18$</h3>
+          <button>Add to Card</button>
+        </div>
+      </div>
+      <div class="card" data-category="pasta">
+        <img src="./imgs/img6.jpeg" alt="pasta">
+        <div class="card-body">
+          <h3>Chicken Alfredo 20$</h3>
+          <button>Add to Card</button>
+        </div>
+      </div>
+
+      <!-- Drinks -->
+      <div class="card" data-category="drinks">
+        <img src="./imgs/img7.jpeg" alt="drink">
+        <div class="card-body">
+          <h3>Fresh Orange Juice 8$</h3>
+          <button>Add to Card</button>
+        </div>
+      </div>
+      <div class="card" data-category="drinks">
+        <img src="./imgs/img8.jpeg" alt="drink">
+        <div class="card-body">
+          <h3>Cold Coffee 10$</h3>
+          <button>Add to Card</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-box">
+        <h3>Restaurant</h3>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Reservation</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-box">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#">Cooked</a></li>
+          <li><a href="#">Deliver</a></li>
+          <li><a href="#">Quality Food</a></li>
+          <li><a href="#">Drinks</a></li>
+        </ul>
+      </div>
+      <div class="footer-box">
+        <h3>Contact Us</h3>
+        <ul>
+          <li>📍 123 Street, Benha, Egypt</li>
+          <li>📞 +20 109 625 4594</li>
+          <li>📧 custom@gmail.com</li>
+        </ul>
+      </div>
+      <div class="footer-box">
+        <h3>Opening</h3>
+        <p>Mon - Sat<br>08AM - 12AM</p>
+        <p>Sunday<br>12PM - 08PM</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>Copyright ©2022 All rights reserved | DESIGN BY <span>ITI</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

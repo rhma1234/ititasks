@@ -1,0 +1,335 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #0a1931;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  position: fixed;   /* يخلي الناف بار ثابت */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.navbar h2 {
+  margin: 0;
+  color: #d4af37; /* لون ذهبي لاسم الموقع */
+  font-family: "Georgia", serif;
+}
+
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.navbar ul li {
+  margin-left: 25px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.navbar ul li a:hover {
+  color: #d4af37;
+}
+
+
+.slider {
+  position: relative;
+  height: 800px;
+  background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') no-repeat center center/cover;
+  color: white;
+  display: flex;
+ background-size: cover;
+  align-items: center;
+  padding-left: 50px;
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.4);
+}
+
+.slider-content {
+  position: relative;
+  max-width: 600px;
+}
+
+.slider-content h1 {
+  font-size: 48px;
+  margin: 0 0 20px;
+  font-weight: bold;
+}
+
+.slider-content p {
+  font-size: 18px;
+  line-height: 1.6;
+  font-style: italic;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  padding-top: 80px; /* عشان المحتوى ما يختفيش ورا الناف بار */
+}
+
+
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 40px;
+  color: white;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.arrow.left {
+  left: 15px;
+}
+
+.arrow.right {
+  right: 15px;
+}
+ /* About Us Section */
+.about {
+  text-align: center;
+  padding: 80px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.about h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #0a1931;
+}
+
+.about p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #333;
+}
+/* Menu Section */
+.menu-section {
+  background: #f1f1f1;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.menu-section h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  font-family: Georgia, serif;
+  text-decoration: underline;
+}
+
+.menu-filters {
+  margin: 20px 0 40px;
+}
+
+.filter-btn {
+  padding: 10px 25px;
+  margin: 5px;
+  border: none;
+  cursor: pointer;
+  background: #8c7b5a;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: #5c4a2d;
+}
+
+.menu-items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  width: 220px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 20px;
+  background: #ffa726;
+}
+
+.card-body h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.card-body button {
+  padding: 10px 20px;
+  background: #8c7b5a;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.card-body button:hover {
+  background: #5c4a2d;
+}
+footer {
+  background: #0d1b2a;
+  color: white;
+  padding: 80px 0 40px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.footer-box h3 {
+  color: orange;
+  margin-bottom: 15px;
+}
+
+.footer-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-box ul li {
+  margin: 8px 0;
+}
+
+.footer-box ul li a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.footer-box ul li a:hover {
+  color: orange;
+}
+
+.copyright {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #444;
+  padding-top: 10px;
+  font-size: 14px;
+}
+
+.copyright span {
+  color: orange;
+  font-weight: bold;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  margin: 0;
+  padding: 20px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 صور في الصف */
+  gap: 30px; /* المسافة بين الصور */
+  justify-content: center;
+}
+
+.gallery-item {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  cursor: pointer;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 250px; /* نفس الارتفاع لكل الصور فوق */
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+/* تأثير تكبير */
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.gallery-item:hover .overlay {
+  opacity: 1;
+}
+
+/* الصور اللي تحت */
+.gallery-item:nth-child(5),
+.gallery-item:nth-child(6) {
+  grid-column: span 2;     /* كل صورة تاخد عمودين */
+  height: 200px;
+  width: 400px;
+  padding-left: 250px;        /* أصغر من اللي فوق */
+}
+
+.gallery-item:nth-child(5) img,
+.gallery-item:nth-child(6) img {
+  height: 100%;
+  object-fit: cover;
+}
